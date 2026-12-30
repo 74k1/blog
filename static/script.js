@@ -67,14 +67,6 @@ function animateText(element, originalText, tempText, onComplete) {
     });
 }
 
-function copycontent(element) {
-    if (!element) return;
-
-    const originalText = element.textContent;
-    navigator.clipboard.writeText(originalText);
-    animateText(element, originalText, "Copied!");
-}
-
 function copyurl(element) {
     if (!element) return;
 

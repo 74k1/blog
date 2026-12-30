@@ -845,19 +845,6 @@ td:nth-child(even) {
   display: inline-block;
 }
 
-.copy::after {
-  padding-left: 1ch;
-  font-size: medium;
-  content: "📋";
-  display: inline-block;
-  color: transparent;
-  text-shadow: 0 0 0 var(--base07);
-}
-
-.copy:hover::after {
-  text-shadow: 0 0 0 var(--base00);
-}
-
 .accent1 {
   color: var(--base0D);
 }
